@@ -14,12 +14,11 @@
 
 Other views:
 
-**No updates, PR not created**
-<img alt="" src="https://github.com/user-attachments/assets/8d6b8d73-e86c-4633-99a0-6300ce8b1d16" />
-
 **Error, contact dev**
 <img alt="" src="https://github.com/user-attachments/assets/686d67bd-4429-41c1-96c4-d65f8b8ad474" />
 
 **Success**
 <img alt="" src="https://github.com/user-attachments/assets/c988fbc9-39bb-48b5-bd40-1e3f7ff2a073" />
 
+**No updates, PR not created**
+<img alt="" src="https://github.com/user-attachments/assets/8d6b8d73-e86c-4633-99a0-6300ce8b1d16" />
