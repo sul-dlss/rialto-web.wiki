@@ -7,6 +7,10 @@ Use the following format for documenting decisions about RIALTO data:
 ***
 # Data Changelog
 
+**04-27-2026: Map Primary School to Other or Not Available**
+* [rialto-tableau] https://github.com/sul-dlss/rialto-tableau/issues/76
+* Map Primary School to `Not Available` (if the Primary School field is Null) or to `Other` (if the Primary School isn't one of the nine schools of interest).
+
 **04-16-2026: Dedupe publications from Dimensions with the same ID**
 * [rialto-airflow] https://github.com/sul-dlss/rialto-airflow/pull/837
 * Merge publications that don't have a DOI but do have the same Dimensions ID.
