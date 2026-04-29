@@ -7,6 +7,10 @@ Use the following format for documenting decisions about RIALTO data:
 ***
 # Data Changelog
 
+**04-29-2026: Author.updated_at set correctly**
+* [rialto-airflow] https://github.com/sul-dlss/rialto-airflow/pull/870
+* Author.updated_at is now set on insert, and when data is updated as part of the load_authors task.
+
 **04-27-2026: Map Primary School to Other or Not Available**
 * [rialto-tableau] https://github.com/sul-dlss/rialto-tableau/issues/76
 * Map Primary School to `Not Available` (if the Primary School field is Null) or to `Other` (if the Primary School isn't one of the nine schools of interest).
