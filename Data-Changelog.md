@@ -7,6 +7,10 @@ Use the following format for documenting decisions about RIALTO data:
 ***
 # Data Changelog
 
+**05-05-2026: Open Access status for preprints**
+* [rialto-airflow] https://github.com/sul-dlss/rialto-airflow/pull/880
+* The open access status for any article of type "preprint" is now set to "preprint" because pre-prints do not have meaningful open access status, even if it is set to a different value in the publication metadata.
+
 **04-29-2026: Author.updated_at set correctly**
 * [rialto-airflow] https://github.com/sul-dlss/rialto-airflow/pull/870
 * Author.updated_at is now set on insert, and when data is updated as part of the load_authors task.
