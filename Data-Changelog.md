@@ -7,6 +7,10 @@ Use the following format for documenting decisions about RIALTO data:
 ***
 # Data Changelog
 
+**06-05-2026: Filter out Open Alex harvested pblications
+* [rialto-airflow] https://github.com/sul-dlss/rialto-airflow/pull/933
+* When publishing data to rialto_reports database use the `*_harvested` columns to filter out everything that was harvested from OpenAlex, irrespective of whether we were able to fill in the metadata from another by platform later. Before we were using the presence of JSON data to do this filtering, which ended up including misattributed publications that were filled in by DOI from other platforms.
+
 **05-05-2026: Open Access status for preprints**
 * [rialto-airflow] https://github.com/sul-dlss/rialto-airflow/pull/880
 * The open access status for any article of type "preprint" is now set to "preprint" because pre-prints do not have meaningful open access status, even if it is set to a different value in the publication metadata.
