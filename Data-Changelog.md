@@ -1,6 +1,6 @@
 Use the following format for documenting decisions about RIALTO data:
 
-## MM-DD-YYYY: Headline about what changed
+## YYYY-MM-DD: Headline about what changed
 * [repo-name] and link to any relevant issue/PR/commit
 * Further detail (optional)
 
