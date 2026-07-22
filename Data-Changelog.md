@@ -9,7 +9,9 @@ Use the following format for documenting decisions about RIALTO data:
 
 ## 2026-07-22: Add Dimensions linkout
 
-Add linkout (original PDF URL) to data that is harvested from Dimensions.
+* https://github.com/sul-dlss/rialto-airflow/pull/948
+* Add linkout (original PDF URL) to data that is harvested from Dimensions
+
 
 ## 2026-06-05: Filter out Open Alex harvested publications
 * [rialto-airflow] https://github.com/sul-dlss/rialto-airflow/pull/933
