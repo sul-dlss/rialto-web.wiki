@@ -7,6 +7,11 @@ Use the following format for documenting decisions about RIALTO data:
 ***
 # Data Changelog
 
+## 2026-08-24: Updated APC dataset to v2
+* [rialto-airflow] https://github.com/sul-dlss/rialto-airflow/pull/957
+* Hopefully we will see more publications with an APC as a result of these changes since we will have hits for 2024 and 2025 now.
+
+
 ## 2026-07-22: Add Dimensions linkout
 
 * [rialto-airflow] https://github.com/sul-dlss/rialto-airflow/pull/948
